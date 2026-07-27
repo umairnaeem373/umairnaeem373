@@ -33,22 +33,17 @@ I'm a full-stack developer based in **Lahore, Pakistan**, currently at **Invento
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,redux,jquery,bootstrap,tailwind,vite,webpack,babel" />
-</p>
 
-<p>
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,rabbitmq,jest" />
+
   <img src="https://cdn.simpleicons.org/socketdotio/010101" height="48" alt="socketio logo" />
-</p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" />
-</p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,supabase" />
 
-<p>
+  <img src="https://cdn.simpleicons.org/shadcnui/000000" height="48" alt="shadcn/ui logo" />
+
   <img src="https://skillicons.dev/icons?i=androidstudio" />
-</p>
 
-<p>
   <img src="https://skillicons.dev/icons?i=git,github,bitbucket,docker,aws,vercel,netlify,npm,yarn,vscode,stackoverflow" />
 </p>
 
