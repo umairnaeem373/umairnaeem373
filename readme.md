@@ -36,7 +36,8 @@ I'm a full-stack developer based in **Lahore, Pakistan**, currently at **Invento
 </p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,socketio,rabbitmq,jest" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,rabbitmq,jest" />
+  <img src="https://img.shields.io/badge/Socket.io-010101?logo=socketdotio&logoColor=white&style=for-the-badge" height="47" alt="socketio logo" />
 </p>
 
 <p>
