@@ -40,7 +40,7 @@ I'm a full-stack developer based in **Lahore, Pakistan**, currently at **Invento
 
   <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,supabase" />
 
-  <img src="https://cdn.simpleicons.org/shadcnui/000000" height="48" alt="shadcn/ui logo" />
+  <img src="https://cdn.simpleicons.org/shadcnui/white" height="48" alt="shadcn/ui logo" />
 
   <img src="https://skillicons.dev/icons?i=androidstudio" />
 
