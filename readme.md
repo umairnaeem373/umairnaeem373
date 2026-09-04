@@ -53,10 +53,6 @@ I'm a full-stack developer based in **Lahore, Pakistan**, currently at **Invento
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=umairnaeem373&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=umairnaeem373&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=umairnaeem373&theme=github-dark-blue&hide_border=true" />
