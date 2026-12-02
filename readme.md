@@ -32,7 +32,7 @@ I'm a full-stack developer based in **Lahore, Pakistan**, currently at **Invento
 ### 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,redux,jquery,bootstrap,tailwind" />
+  <img src="https://skillicons.dev/icons?i=js,ts,php,html,css,react,nextjs,redux,jquery,bootstrap,tailwind" />
 
   <img src="https://cdn.simpleicons.org/shadcnui/white" height="48" alt="shadcn/ui logo" />
   
