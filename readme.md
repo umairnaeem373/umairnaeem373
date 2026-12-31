@@ -42,7 +42,7 @@ I'm a full-stack developer based in **Lahore, Pakistan**, currently at **Invento
 
   <img src="https://cdn.simpleicons.org/socketdotio/white" height="48" alt="socketio logo" />
 
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,supabase" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,supabase" />
 
   <img src="https://skillicons.dev/icons?i=androidstudio" />
 
